@@ -1,0 +1,19 @@
+target/
+*.jar
+*.class
+
+# H2 database files
+*.mv.db
+*.trace.db
+
+# Logs
+*.log
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
